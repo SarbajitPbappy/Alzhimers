@@ -1,0 +1,14 @@
+# Versions: TensorFlow 2.19.0 is the version printed in the saved notebook output.
+# The other packages were not pinned in the notebooks; add the versions from your own
+# Kaggle session (pip freeze) if you need exact reproducibility.
+tensorflow==2.19.0
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+matplotlib
+pillow
+tqdm
+kagglehub

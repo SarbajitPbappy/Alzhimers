@@ -1,0 +1,24 @@
+# data and model files (large; see DATA.md for where to get them)
+data/
+*.keras
+*.h5
+*.weights.h5
+*.pkl
+*.npy
+*.zip
+
+# notebook / python noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
+
+# secrets
+kaggle.json
+.env
