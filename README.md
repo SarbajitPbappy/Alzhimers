@@ -1,6 +1,6 @@
 # Quantum-Inspired Hybrid DenseNet for MRI-Based Alzheimer's Disease Classification
 
-Code for the manuscript *"A Quantum-Inspired Hybrid DenseNet Framework with Imbalance-Aware Learning for MRI-Based Alzheimer's Disease Classification"* (under review at PLOS ONE).
+Code for the manuscript *"A Quantum-Inspired Hybrid DenseNet Framework with Imbalance-Aware Learning for MRI-Based Alzheimer's Disease Classification"* (**Accepted in PLoS ONE** **DOI:** 10.1371/journal.pone.0364594).
 
 The model is a DenseNet201 backbone followed by a small **quantum-inspired layer**. The layer is a classical, data re-uploading style layer written in TensorFlow/Keras operations (cosine encodings, trainable rotations, entanglement-like mixing). It does not need a quantum computer or any quantum package. The task is 4-class classification of OASIS brain MRI slices: Non Demented, Very mild, Mild, and Moderate Dementia.
 
